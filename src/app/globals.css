@@ -1,0 +1,130 @@
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #080d18;
+  color: #edf3ff;
+  font-family: Arial, sans-serif;
+}
+
+.panel {
+  background: #111c30;
+  border: 1px solid #293b59;
+  border-radius: 16px;
+}
+
+.field {
+  width: 100%;
+  box-sizing: border-box;
+  background: #091323;
+  border: 1px solid #344866;
+  border-radius: 10px;
+  padding: 12px;
+  color: #edf3ff;
+  font-size: 13px;
+  outline: none;
+}
+
+.field:focus {
+  border-color: #397df5;
+}
+
+.primary {
+  background: #397df5;
+  color: white;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.requirement {
+  border-bottom: 1px solid #293b59;
+  padding: 12px 0;
+}
+
+.requirement summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  list-style-position: outside;
+}
+
+.requirement summary:hover {
+  color: #93baff;
+}
+
+.source-text {
+  margin-top: 8px;
+  color: #94a8c5;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.edit-label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #94a8c5;
+  font-size: 11px;
+}
+
+.compact-field {
+  min-height: 40px;
+  padding: 9px 10px;
+}
+
+.remove-btn {
+  margin-top: 9px;
+  color: #fb8798;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.add-btn {
+  margin-top: 14px;
+  color: #83b2ff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-btn:hover,
+.remove-btn:hover {
+  text-decoration: underline;
+}
+
+.empty-state {
+  border: 1px dashed #344866;
+  border-radius: 10px;
+  padding: 14px;
+  color: #91a0b8;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.count {
+  border-radius: 20px;
+  background: #1c2c47;
+  padding: 3px 9px;
+  color: #c7d9f7;
+  font-size: 11px;
+}
+
+.status {
+  color: #91a8c8;
+  font-size: 10px;
+  font-weight: 400;
+  white-space: nowrap;
+}
